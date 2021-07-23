@@ -4,14 +4,11 @@
 
 abstract class [Action](#Action)\<T extends [Intent](#Intent)\> with [Diagnosticable](#Diagnosticable)
 
-
 Базовый класс для действий.
 
 Как следует из названия, [Action](#Action) - это действие или команда, которые необходимо выполнить. Обычно они вызываются в результате действия пользователя, такого как сочетание клавиш в виджете [Shortcuts](#Shortcuts), которое используется для поиска намерения, которое передается в [ActionDispatcher](#ActionDispatcher) для сопоставления намерения ([Intent](#Intent)) с действием ([Action](#Action)) и его вызова.
 
 ActionDispatcher может ссылаться на [Action](#Action) на первичном фокусе, или без учета фокуса.
-
-## <a name="Action.invoke"></a>invoke
 
 Смотрите также:
 
