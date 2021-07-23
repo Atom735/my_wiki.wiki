@@ -11,6 +11,8 @@ abstract class [Action](#Action)\<T extends [Intent](#Intent)\> with [Diagnostic
 
 ActionDispatcher может ссылаться на [Action](#Action) на первичном фокусе, или без учета фокуса.
 
+## <a name="Action.invoke"></a>invoke
+
 Смотрите также:
 
 - [Shortcuts](#Shortcuts) - это виджет, содержащий карту клавиш, в которой он ищет комбинации клавиш для вызова действий.
